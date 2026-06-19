@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff3e0"/>
+<rect x="120" y="120" width="220" height="260" rx="16" fill="#ffd1a8"/>
+<circle cx="560" cy="250" r="120" fill="#ffb27a"/>
+<text x="400" y="450" font-family="Arial" font-size="40" font-weight="bold" text-anchor="middle" fill="#7a3b12">GOODS</text>
+</svg>

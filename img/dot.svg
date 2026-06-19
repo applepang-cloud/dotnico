@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="700" viewBox="0 0 520 700">
+<defs><radialGradient id="b" cx="0.5" cy="0.4" r="0.7">
+<stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#4a2fb0"/></radialGradient></defs>
+<ellipse cx="260" cy="660" rx="150" ry="30" fill="#000" opacity="0.12"/>
+<path d="M260 70 C150 70 110 180 130 300 C150 430 180 560 260 600 C340 560 370 430 390 300 C410 180 370 70 260 70Z" fill="url(#b)"/>
+<circle cx="210" cy="250" r="34" fill="#fff"/><circle cx="310" cy="250" r="34" fill="#fff"/>
+<circle cx="216" cy="258" r="16" fill="#222"/><circle cx="316" cy="258" r="16" fill="#222"/>
+<path d="M205 330 Q260 380 315 330" stroke="#222" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M150 90 L120 30 L185 75Z" fill="#4a2fb0"/><path d="M370 90 L400 30 L335 75Z" fill="#4a2fb0"/>
+<text x="260" y="690" font-family="Arial" font-size="34" font-weight="bold" text-anchor="middle" fill="#7a3b12">DOT</text>
+</svg>
